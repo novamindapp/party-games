@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>150+ Truth or Dare Questions for Adults & Teens | Party Games</title>
+    <meta name="description" content="The ultimate collection of 150+ truth or dare questions for adults, teens, couples, and friends. Funny, dirty, and hard truth or dare questions for your next party!">
+    <meta name="keywords" content="truth or dare questions, truth or dare for adults, funny truth or dare, dirty truth or dare, party games">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+        }
+        header h1 {
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .nav-links a {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+        .nav-links a:hover, .nav-links a.active {
+            background: white;
+            color: #f5576c;
+        }
+        .question-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        .question-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 35px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .question-text {
+            font-size: 1.15em;
+            font-weight: 600;
+            color: #333;
+        }
+        .category-tag {
+            display: inline-block;
+            padding: 3px 12px;
+            border-radius: 15px;
+            font-size: 0.75em;
+            margin-bottom: 10px;
+            margin-right: 5px;
+        }
+        .category-tag.truth { background: #d1ecf1; color: #0c5460; }
+        .category-tag.dare { background: #f8d7da; color: #721c24; }
+        .category-tag.funny { background: #fff3cd; color: #856404; }
+        .category-tag.dirty { background: #f3e5f5; color: #6a1b9a; }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            opacity: 0.8;
+            font-size: 0.9em;
+        }
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.6em; }
+            .question-card { padding: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Truth or Dare Questions</h1>
+            <p>150+ truth questions and dares for your next party, date night, or group chat!</p>
+            <nav class="nav-links">
+                <a href="index.html">Would You Rather</a>
+                <a href="truth-or-dare.html" class="active">Truth or Dare</a>
+                <a href="never-have-i-ever.html">Never Have I Ever</a>
+            </nav>
+        </header>
+
+        <div id="questions-container"></div>
+
+        <footer>
+            <p>Party Games Hub &copy; 2025 | Would You Rather | Truth or Dare | Never Have I Ever</p>
+        </footer>
+    </div>
+
+    <script>
+        const questions = [
+            { text: "What is the most embarrassing thing you have ever done?", type: "truth", cat: "funny" },
+            { text: "Do 10 jumping jacks right now.", type: "dare", cat: "funny" },
+            { text: "Have you ever lied to your best friend?", type: "truth", cat: "funny" },
+            { text: "Text your crush 'I have a secret to tell you.'", type: "dare", cat: "dirty" },
+            { text: "What is your biggest fear?", type: "truth", cat: "funny" },
+            { text: "Sing the chorus of your favorite song out loud.", type: "dare", cat: "funny" },
+            { text: "What is the worst gift you have ever received?", type: "truth", cat: "funny" },
+            { text: "Do your best impression of a celebrity.", type: "dare", cat: "funny" },
+            { text: "Have you ever cheated on a test?", type: "truth", cat: "funny" },
+            { text: "Let someone draw on your face with a marker.", type: "dare", cat: "funny" },
+            { text: "What is your most cringe-worthy moment?", type: "truth", cat: "funny" },
+            { text: "Talk in an accent for the next 3 rounds.", type: "dare", cat: "funny" },
+            { text: "Who is your secret crush?", type: "truth", cat: "dirty" },
+            { text: "Send a flirty message to the 5th person in your contacts.", type: "dare", cat: "dirty" },
+            { text: "What is the biggest lie you have ever told?", type: "truth", cat: "funny" },
+            { text: "Eat a spoonful of hot sauce.", type: "dare", cat: "funny" },
+            { text: "Have you ever stalked someone on social media?", type: "truth", cat: "funny" },
+            { text: "Post an embarrassing photo on your story for 1 hour.", type: "dare", cat: "funny" },
+            { text: "What is your guilty pleasure?", type: "truth", cat: "funny" },
+            { text: "Do a handstand (or try to) for 10 seconds.", type: "dare", cat: "funny" },
+            { text: "Have you ever been rejected?", type: "truth", cat: "funny" },
+            { text: "Call a random number and sing Happy Birthday.", type: "dare", cat: "funny" },
+            { text: "What is the weirdest dream you have ever had?", type: "truth", cat: "funny" },
+            { text: "Wear your clothes backward for the next 2 rounds.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a one-night stand?", type: "truth", cat: "dirty" },
+            { text: "Kiss the person to your left on the cheek.", type: "dare", cat: "dirty" },
+            { text: "What is your biggest regret?", type: "truth", cat: "funny" },
+            { text: "Do 20 push-ups right now.", type: "dare", cat: "funny" },
+            { text: "Have you ever been arrested?", type: "truth", cat: "funny" },
+            { text: "Let the group go through your phone for 2 minutes.", type: "dare", cat: "funny" },
+            { text: "What is the most illegal thing you have ever done?", type: "truth", cat: "funny" },
+            { text: "Drink a glass of water without using your hands.", type: "dare", cat: "funny" },
+            { text: "Have you ever ghosted someone?", type: "truth", cat: "funny" },
+            { text: "Send a voice note of you singing to your ex.", type: "dare", cat: "dirty" },
+            { text: "What is your body count?", type: "truth", cat: "dirty" },
+            { text: "Give a lap dance to the person next to you.", type: "dare", cat: "dirty" },
+            { text: "What is the worst date you have ever been on?", type: "truth", cat: "funny" },
+            { text: "Eat a raw onion slice.", type: "dare", cat: "funny" },
+            { text: "Have you ever sent a nude?", type: "truth", cat: "dirty" },
+            { text: "Show the last photo you took on your phone.", type: "dare", cat: "funny" },
+            { text: "What is your biggest insecurity?", type: "truth", cat: "funny" },
+            { text: "Do your best animal impression.", type: "dare", cat: "funny" },
+            { text: "Have you ever been in love?", type: "truth", cat: "funny" },
+            { text: "Let someone write a status on your social media.", type: "dare", cat: "funny" },
+            { text: "What is the most embarrassing thing your parents know about you?", type: "truth", cat: "funny" },
+            { text: "Hold an ice cube in your hand until it melts.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on a teacher?", type: "truth", cat: "funny" },
+            { text: "Call your parents and tell them you are pregnant (or got someone pregnant).", type: "dare", cat: "funny" },
+            { text: "What is your biggest turn-on?", type: "truth", cat: "dirty" },
+            { text: "Whisper something dirty in someone's ear.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing nickname you have had?", type: "truth", cat: "funny" },
+            { text: "Do the worm dance move.", type: "dare", cat: "funny" },
+            { text: "Have you ever been caught doing something you should not?", type: "truth", cat: "funny" },
+            { text: "Wear a sock on your hand as a puppet for the next round.", type: "dare", cat: "funny" },
+            { text: "What is the craziest place you have had sex?", type: "truth", cat: "dirty" },
+            { text: "Remove one item of clothing.", type: "dare", cat: "dirty" },
+            { text: "What is your most shallow reason for not dating someone?", type: "truth", cat: "funny" },
+            { text: "Let the group give you a new hairstyle.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a friends-with-benefits situation?", type: "truth", cat: "dirty" },
+            { text: "Send a risky text to someone you like.", type: "dare", cat: "dirty" },
+            { text: "What is the worst thing you have ever said to someone?", type: "truth", cat: "funny" },
+            { text: "Do your best runway model walk.", type: "dare", cat: "funny" },
+            { text: "Have you ever been fired from a job?", type: "truth", cat: "funny" },
+            { text: "Eat a spoonful of sugar.", type: "dare", cat: "funny" },
+            { text: "What is your deepest secret?", type: "truth", cat: "funny" },
+            { text: "Let someone tickle you for 30 seconds.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a pregnancy scare?", type: "truth", cat: "dirty" },
+            { text: "Kiss someone of the same gender.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing text you have sent to the wrong person?", type: "truth", cat: "funny" },
+            { text: "Do a cartwheel (or try to).", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on your friend's partner?", type: "truth", cat: "dirty" },
+            { text: "Send a screenshot of your search history from the last 24 hours.", type: "dare", cat: "funny" },
+            { text: "What is your biggest fantasy?", type: "truth", cat: "dirty" },
+            { text: "Give someone a hickey.", type: "dare", cat: "dirty" },
+            { text: "What is the worst thing you have done out of jealousy?", type: "truth", cat: "funny" },
+            { text: "Speak only in questions for the next 3 rounds.", type: "dare", cat: "funny" },
+            { text: "Have you ever faked an orgasm?", type: "truth", cat: "dirty" },
+            { text: "Do a striptease (keep underwear on).", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing in your room right now?", type: "truth", cat: "funny" },
+            { text: "Let someone give you a makeover with their eyes closed.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a threesome?", type: "truth", cat: "dirty" },
+            { text: "Make out with a pillow for 30 seconds.", type: "dare", cat: "dirty" },
+            { text: "What is the biggest misconception people have about you?", type: "truth", cat: "funny" },
+            { text: "Do an impression of someone in the room.", type: "dare", cat: "funny" },
+            { text: "Have you ever used a dating app?", type: "truth", cat: "funny" },
+            { text: "Send your ex a message saying 'I miss you'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have searched for?", type: "truth", cat: "funny" },
+            { text: "Hold a plank for 60 seconds.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on two people at once?", type: "truth", cat: "funny" },
+            { text: "Let the group choose your profile picture for a day.", type: "dare", cat: "funny" },
+            { text: "What is the most awkward encounter you have had with an ex?", type: "truth", cat: "funny" },
+            { text: "Do your best twerk for 10 seconds.", type: "dare", cat: "funny" },
+            { text: "Have you ever been the other woman/man?", type: "truth", cat: "dirty" },
+            { text: "Send a flirty DM to a celebrity.", type: "dare", cat: "dirty" },
+            { text: "What is the worst rumor you have heard about yourself?", type: "truth", cat: "funny" },
+            { text: "Eat something without using your hands.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a workplace romance?", type: "truth", cat: "dirty" },
+            { text: "Repost your most-liked photo with a funny caption.", type: "dare", cat: "funny" },
+            { text: "What is the most childish thing you still do?", type: "truth", cat: "funny" },
+            { text: "Do 50 squats.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a one-sided love?", type: "truth", cat: "funny" },
+            { text: "Send a voice note of you laughing maniacally.", type: "dare", cat: "funny" },
+            { text: "What is the most embarrassing thing you have worn in public?", type: "truth", cat: "funny" },
+            { text: "Let someone write on your forehead with a marker.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a rebound?", type: "truth", cat: "dirty" },
+            { text: "Kiss someone's foot.", type: "dare", cat: "dirty" },
+            { text: "What is the most desperate thing you have done for attention?", type: "truth", cat: "funny" },
+            { text: "Do the chicken dance for 30 seconds.", type: "dare", cat: "funny" },
+            { text: "Have you ever been in a love triangle?", type: "truth", cat: "dirty" },
+            { text: "Send a risky text to your crush and screenshot the reply.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing your partner knows about you?", type: "truth", cat: "funny" },
+            { text: "Let the group choose your outfit for the next round.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a secret relationship?", type: "truth", cat: "dirty" },
+            { text: "Give someone a massage for 2 minutes.", type: "dare", cat: "dirty" },
+            { text: "What is the worst thing you have done while drunk?", type: "truth", cat: "funny" },
+            { text: "Do your best opera singer impression.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a holiday romance?", type: "truth", cat: "dirty" },
+            { text: "Send a message to your crush saying 'I had a dream about you last night'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing autocorrect fail you have had?", type: "truth", cat: "funny" },
+            { text: "Balance a book on your head for 2 minutes.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on a coworker?", type: "truth", cat: "dirty" },
+            { text: "Send a flirty GIF to the last person you texted.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done on a date?", type: "truth", cat: "funny" },
+            { text: "Do your best robot dance.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a friends with benefits turn into more?", type: "truth", cat: "dirty" },
+            { text: "Send a text to your ex saying 'We need to talk'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have said during sex?", type: "truth", cat: "dirty" },
+            { text: "Do a trust fall with someone.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on someone much older or younger?", type: "truth", cat: "dirty" },
+            { text: "Send a voice note of you moaning someone's name.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done at a party?", type: "truth", cat: "funny" },
+            { text: "Let someone give you a temporary tattoo with a marker.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a rebound relationship?", type: "truth", cat: "dirty" },
+            { text: "Send a message to your crush saying 'I think about you a lot'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done in front of your crush?", type: "truth", cat: "funny" },
+            { text: "Do your best breakdance move.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a secret admirer?", type: "truth", cat: "funny" },
+            { text: "Send a screenshot of your camera roll to the group.", type: "dare", cat: "funny" },
+            { text: "What is the most embarrassing thing you have done while sleepwalking?", type: "truth", cat: "funny" },
+            { text: "Wear a sign that says 'I lost a bet' for the next round.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on a fictional character?", type: "truth", cat: "funny" },
+            { text: "Send a message to your parents saying 'I am moving out tomorrow'.", type: "dare", cat: "funny" },
+            { text: "What is the most embarrassing thing you have done at work?", type: "truth", cat: "funny" },
+            { text: "Do a freestyle rap about someone in the room.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a workplace fling?", type: "truth", cat: "dirty" },
+            { text: "Send a flirty message to your boss.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done on social media?", type: "truth", cat: "funny" },
+            { text: "Let the group choose your next meal.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a holiday fling?", type: "truth", cat: "dirty" },
+            { text: "Send a message to your ex saying 'I still have your hoodie'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done in a relationship?", type: "truth", cat: "funny" },
+            { text: "Do your best yoga pose and hold it for 30 seconds.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a rebound that turned serious?", type: "truth", cat: "dirty" },
+            { text: "Send a voice note of you reading a dirty paragraph from a book.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done at a family gathering?", type: "truth", cat: "funny" },
+            { text: "Let someone style your hair however they want.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a secret hookup?", type: "truth", cat: "dirty" },
+            { text: "Send a message to your crush saying 'I had a crush on you for years'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done at school?", type: "truth", cat: "funny" },
+            { text: "Do your best ballet pirouette.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on your friend's sibling?", type: "truth", cat: "dirty" },
+            { text: "Send a flirty message to your best friend.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done in a car?", type: "truth", cat: "funny" },
+            { text: "Let someone paint your nails however they want.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on your neighbor?", type: "truth", cat: "dirty" },
+            { text: "Send a message to your ex saying 'I saw someone who looked like you today'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done at the gym?", type: "truth", cat: "funny" },
+            { text: "Do your best martial arts moves.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on a stranger?", type: "truth", cat: "funny" },
+            { text: "Send a message to your crush saying 'I had a dream we were together'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done at a restaurant?", type: "truth", cat: "funny" },
+            { text: "Let the group choose your next 3 social media posts.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on someone you should not have?", type: "truth", cat: "dirty" },
+            { text: "Send a flirty message to the person you last called.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done on vacation?", type: "truth", cat: "funny" },
+            { text: "Do your best cheerleading routine.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on a friend's parent?", type: "truth", cat: "dirty" },
+            { text: "Send a message to your ex saying 'I found your old letter'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done at a wedding?", type: "truth", cat: "funny" },
+            { text: "Wear a funny hat for the next 3 rounds.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on a celebrity?", type: "truth", cat: "funny" },
+            { text: "Send a message to your crush saying 'You are in my thoughts'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done at a funeral?", type: "truth", cat: "funny" },
+            { text: "Do your best moonwalk.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on someone online?", type: "truth", cat: "funny" },
+            { text: "Send a message to your ex saying 'I miss our conversations'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done on a first date?", type: "truth", cat: "funny" },
+            { text: "Let the group choose your wallpaper for a day.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on a roommate?", type: "truth", cat: "dirty" },
+            { text: "Send a flirty message to the first person in your recent calls.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done while drunk texting?", type: "truth", cat: "funny" },
+            { text: "Do your best air guitar solo for 30 seconds.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on a delivery person?", type: "truth", cat: "funny" },
+            { text: "Send a message to your crush saying 'I had a dream about us'.", type: "dare", cat: "dirty" },
+            { text: "What is the most embarrassing thing you have done at a sleepover?", type: "truth", cat: "funny" },
+            { text: "Let someone draw a mustache on you with a marker.", type: "dare", cat: "funny" },
+            { text: "Have you ever had a crush on a bartender?", type: "truth", cat: "dirty" },
+            { text: "Send a message to your ex saying 'I heard our song today'.", type: "dare", cat: "dirty" }
+        ];
+
+        const container = document.getElementById('questions-container');
+        questions.forEach((q, i) => {
+            const typeLabel = q.type === 'truth' ? 'TRUTH' : 'DARE';
+            const html = `
+                <div class="question-card">
+                    <span class="category-tag ${q.type}">${typeLabel}</span>
+                    <span class="category-tag ${q.cat}">${q.cat.toUpperCase()}</span>
+                    <div class="question-text"><span class="question-number">${i+1}</span>${q.text}</div>
+                </div>
+            `;
+            container.insertAdjacentHTML('beforeend', html);
+        });
+    </script>
+</body>
+</html>
