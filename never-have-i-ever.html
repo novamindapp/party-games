@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>120+ Never Have I Ever Questions for Adults & Teens | Party Games</title>
+    <meta name="description" content="The ultimate collection of 120+ Never Have I Ever questions for adults, teens, couples, and friends. Funny, dirty, and crazy Never Have I Ever questions for your next party!">
+    <meta name="keywords" content="never have i ever questions, never have i ever for adults, funny never have i ever, dirty never have i ever, party games">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+        }
+        header h1 {
+            font-size: 2.2em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .nav-links a {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+        .nav-links a:hover, .nav-links a.active {
+            background: white;
+            color: #00a8cc;
+        }
+        .question-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        .question-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 35px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .question-text {
+            font-size: 1.15em;
+            font-weight: 600;
+            color: #333;
+        }
+        .category-tag {
+            display: inline-block;
+            padding: 3px 12px;
+            border-radius: 15px;
+            font-size: 0.75em;
+            margin-bottom: 10px;
+            margin-right: 5px;
+        }
+        .category-tag.funny { background: #fff3cd; color: #856404; }
+        .category-tag.dirty { background: #f8d7da; color: #721c24; }
+        .category-tag.hard { background: #d1ecf1; color: #0c5460; }
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            opacity: 0.8;
+            font-size: 0.9em;
+        }
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.6em; }
+            .question-card { padding: 18px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Never Have I Ever Questions</h1>
+            <p>120+ never have I ever questions for your next party, date night, or group chat!</p>
+            <nav class="nav-links">
+                <a href="index.html">Would You Rather</a>
+                <a href="truth-or-dare.html">Truth or Dare</a>
+                <a href="never-have-i-ever.html" class="active">Never Have I Ever</a>
+            </nav>
+        </header>
+
+        <div id="questions-container"></div>
+
+        <footer>
+            <p>Party Games Hub &copy; 2025 | Would You Rather | Truth or Dare | Never Have I Ever</p>
+        </footer>
+    </div>
+
+    <script>
+        const questions = [
+            { text: "Never have I ever lied to my best friend.", cat: "funny" },
+            { text: "Never have I ever had a one-night stand.", cat: "dirty" },
+            { text: "Never have I ever cheated on a test.", cat: "funny" },
+            { text: "Never have I ever sent a nude.", cat: "dirty" },
+            { text: "Never have I ever stalked someone on social media.", cat: "funny" },
+            { text: "Never have I ever faked being sick to skip school or work.", cat: "funny" },
+            { text: "Never have I ever had a crush on a teacher.", cat: "funny" },
+            { text: "Never have I ever ghosted someone.", cat: "funny" },
+            { text: "Never have I ever been arrested.", cat: "funny" },
+            { text: "Never have I ever had a friends-with-benefits situation.", cat: "dirty" },
+            { text: "Never have I ever peed in a pool.", cat: "funny" },
+            { text: "Never have I ever had a threesome.", cat: "dirty" },
+            { text: "Never have I ever eaten food that fell on the floor.", cat: "funny" },
+            { text: "Never have I ever had a pregnancy scare.", cat: "dirty" },
+            { text: "Never have I ever lied about my age.", cat: "funny" },
+            { text: "Never have I ever had a workplace romance.", cat: "dirty" },
+            { text: "Never have I ever stolen something.", cat: "funny" },
+            { text: "Never have I ever had a secret relationship.", cat: "dirty" },
+            { text: "Never have I ever been drunk in public.", cat: "funny" },
+            { text: "Never have I ever had a holiday fling.", cat: "dirty" },
+            { text: "Never have I ever farted in public and blamed someone else.", cat: "funny" },
+            { text: "Never have I ever had a rebound.", cat: "dirty" },
+            { text: "Never have I ever used a fake ID.", cat: "funny" },
+            { text: "Never have I ever had a crush on a coworker.", cat: "dirty" },
+            { text: "Never have I ever been fired from a job.", cat: "funny" },
+            { text: "Never have I ever had a friends with benefits turn into more.", cat: "dirty" },
+            { text: "Never have I ever cheated in a relationship.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a friend's sibling.", cat: "dirty" },
+            { text: "Never have I ever been in a love triangle.", cat: "dirty" },
+            { text: "Never have I ever had a secret hookup.", cat: "dirty" },
+            { text: "Never have I ever laughed so hard I peed a little.", cat: "funny" },
+            { text: "Never have I ever had a crush on a stranger.", cat: "funny" },
+            { text: "Never have I ever been in handcuffs.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a celebrity.", cat: "funny" },
+            { text: "Never have I ever had a workplace fling.", cat: "dirty" },
+            { text: "Never have I ever lied to my parents about where I was.", cat: "funny" },
+            { text: "Never have I ever had a crush on a neighbor.", cat: "dirty" },
+            { text: "Never have I ever been caught doing something I should not.", cat: "funny" },
+            { text: "Never have I ever had a crush on a roommate.", cat: "dirty" },
+            { text: "Never have I ever sent a text to the wrong person.", cat: "funny" },
+            { text: "Never have I ever had a crush on a bartender.", cat: "dirty" },
+            { text: "Never have I ever been in a fight.", cat: "funny" },
+            { text: "Never have I ever had a crush on a delivery person.", cat: "funny" },
+            { text: "Never have I ever broken something and not told anyone.", cat: "funny" },
+            { text: "Never have I ever had a crush on a friend's parent.", cat: "dirty" },
+            { text: "Never have I ever snuck out of the house.", cat: "funny" },
+            { text: "Never have I ever had a secret admirer.", cat: "funny" },
+            { text: "Never have I ever been in the friend zone.", cat: "funny" },
+            { text: "Never have I ever had a crush on two people at once.", cat: "funny" },
+            { text: "Never have I ever been on a blind date.", cat: "funny" },
+            { text: "Never have I ever had a crush on a fictional character.", cat: "funny" },
+            { text: "Never have I ever been stood up on a date.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone online.", cat: "funny" },
+            { text: "Never have I ever been in a long-distance relationship.", cat: "funny" },
+            { text: "Never have I ever had a crush on a coworker's partner.", cat: "dirty" },
+            { text: "Never have I ever been to a nude beach.", cat: "dirty" },
+            { text: "Never have I ever had a crush on my boss.", cat: "dirty" },
+            { text: "Never have I ever been caught looking at something inappropriate.", cat: "dirty" },
+            { text: "Never have I ever had a dream about someone in this room.", cat: "dirty" },
+            { text: "Never have I ever been in an open relationship.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a teacher's assistant.", cat: "dirty" },
+            { text: "Never have I ever been to a strip club.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a police officer.", cat: "funny" },
+            { text: "Never have I ever been handcuffed for fun.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a doctor.", cat: "funny" },
+            { text: "Never have I ever role-played in the bedroom.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a nurse.", cat: "funny" },
+            { text: "Never have I ever used a dating app.", cat: "funny" },
+            { text: "Never have I ever had a crush on a firefighter.", cat: "funny" },
+            { text: "Never have I ever been in a situationship.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a personal trainer.", cat: "dirty" },
+            { text: "Never have I ever had a one-sided love.", cat: "funny" },
+            { text: "Never have I ever had a crush on a barista.", cat: "funny" },
+            { text: "Never have I ever been in a rebound relationship.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a librarian.", cat: "funny" },
+            { text: "Never have I ever had a secret crush on a friend.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a cashier.", cat: "funny" },
+            { text: "Never have I ever been in love with two people at once.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a flight attendant.", cat: "funny" },
+            { text: "Never have I ever had a holiday romance.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a pilot.", cat: "funny" },
+            { text: "Never have I ever had a workplace crush that went nowhere.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a dentist.", cat: "funny" },
+            { text: "Never have I ever had a crush on a therapist.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a lawyer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a judge.", cat: "funny" },
+            { text: "Never have I ever had a crush on a politician.", cat: "funny" },
+            { text: "Never have I ever had a crush on a news anchor.", cat: "funny" },
+            { text: "Never have I ever had a crush on a YouTuber.", cat: "funny" },
+            { text: "Never have I ever had a crush on a TikToker.", cat: "funny" },
+            { text: "Never have I ever had a crush on a streamer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a gamer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a musician.", cat: "funny" },
+            { text: "Never have I ever had a crush on an actor.", cat: "funny" },
+            { text: "Never have I ever had a crush on an actress.", cat: "funny" },
+            { text: "Never have I ever had a crush on a model.", cat: "funny" },
+            { text: "Never have I ever had a crush on an athlete.", cat: "funny" },
+            { text: "Never have I ever had a crush on a coach.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a teammate.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a classmate.", cat: "funny" },
+            { text: "Never have I ever had a crush on a study buddy.", cat: "funny" },
+            { text: "Never have I ever had a crush on a lab partner.", cat: "funny" },
+            { text: "Never have I ever had a crush on a project partner.", cat: "funny" },
+            { text: "Never have I ever had a crush on a group member.", cat: "funny" },
+            { text: "Never have I ever had a crush on a tutor.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a mentor.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a supervisor.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a manager.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a director.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a CEO.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a founder.", cat: "dirty" },
+            { text: "Never have I ever had a crush on an investor.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a client.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a customer.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a vendor.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a supplier.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a contractor.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a freelancer.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a consultant.", cat: "dirty" },
+            { text: "Never have I ever had a crush on an intern.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a volunteer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a neighbor's partner.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a friend's ex.", cat: "dirty" },
+            { text: "Never have I ever had a crush on an ex's friend.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a sibling's friend.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a friend's crush.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a partner's friend.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a friend's partner.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a partner's sibling.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a sibling's partner.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a cousin.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a distant relative.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a wedding.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a funeral.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a party.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a concert.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at the gym.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at the beach.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at the mall.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at the library.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a coffee shop.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a bar.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a club.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a restaurant.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a park.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone on public transport.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone in a rideshare.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at the airport.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a hotel.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a resort.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone on vacation.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a conference.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a networking event.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a reunion.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a wedding reception.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a baby shower.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a birthday party.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a house party.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a game night.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a sleepover.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a study session.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a group project meeting.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a team building event.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a company retreat.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a training session.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a workshop.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a seminar.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone at a webinar.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a virtual meeting.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone at a Zoom call.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone on a dating app.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone I matched with online.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone I never met in person.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone from a different country.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone I only saw once.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone whose name I did not know.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone I should not have.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone much older than me.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone much younger than me.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone of the same gender.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone of a different race.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone with a completely different lifestyle.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone I knew was bad for me.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone who was taken.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone who did not know I existed.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone who rejected me.", cat: "funny" },
+            { text: "Never have I ever had a crush on someone I used to hate.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone I worked with closely.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone I supervised.", cat: "dirty" },
+            { text: "Never have I ever had a crush on someone who supervised me.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a celebrity I actually met.", cat: "funny" },
+            { text: "Never have I ever had a crush on a fictional character from a book.", cat: "funny" },
+            { text: "Never have I ever had a crush on a fictional character from a movie.", cat: "funny" },
+            { text: "Never have I ever had a crush on a fictional character from a TV show.", cat: "funny" },
+            { text: "Never have I ever had a crush on a video game character.", cat: "funny" },
+            { text: "Never have I ever had a crush on an anime character.", cat: "funny" },
+            { text: "Never have I ever had a crush on a cartoon character.", cat: "funny" },
+            { text: "Never have I ever had a crush on a superhero.", cat: "funny" },
+            { text: "Never have I ever had a crush on a villain.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Disney character.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Marvel character.", cat: "funny" },
+            { text: "Never have I ever had a crush on a DC character.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Harry Potter character.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Game of Thrones character.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a Stranger Things character.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Bridgerton character.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a reality TV star.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Love Island contestant.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a Bachelor contestant.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a Bachelorette contestant.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a Survivor contestant.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Big Brother contestant.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a drag queen.", cat: "funny" },
+            { text: "Never have I ever had a crush on a podcaster.", cat: "funny" },
+            { text: "Never have I ever had a crush on a comedian.", cat: "funny" },
+            { text: "Never have I ever had a crush on a DJ.", cat: "funny" },
+            { text: "Never have I ever had a crush on a dancer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a singer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a rapper.", cat: "funny" },
+            { text: "Never have I ever had a crush on a K-pop idol.", cat: "funny" },
+            { text: "Never have I ever had a crush on a J-pop idol.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Bollywood actor.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Tollywood actor.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Nollywood actor.", cat: "funny" },
+            { text: "Never have I ever had a crush on a TikTok star.", cat: "funny" },
+            { text: "Never have I ever had a crush on an Instagram influencer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Twitter mutual.", cat: "funny" },
+            { text: "Never have I ever had a crush on a LinkedIn connection.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a Facebook friend.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Snapchat friend.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a WhatsApp contact.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a Telegram contact.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a Discord friend.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Reddit user.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Quora user.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Stack Overflow user.", cat: "funny" },
+            { text: "Never have I ever had a crush on a GitHub contributor.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Stack Exchange user.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Medium writer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Substack writer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a blogger.", cat: "funny" },
+            { text: "Never have I ever had a crush on a vlogger.", cat: "funny" },
+            { text: "Never have I ever had a crush on a live streamer.", cat: "funny" },
+            { text: "Never have I ever had a crush on an ASMR creator.", cat: "funny" },
+            { text: "Never have I ever had a crush on a mukbang creator.", cat: "funny" },
+            { text: "Never have I ever had a crush on a fitness influencer.", cat: "dirty" },
+            { text: "Never have I ever had a crush on a beauty influencer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a fashion influencer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a travel influencer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a food influencer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a pet influencer.", cat: "funny" },
+            { text: "Never have I ever had a crush on a meme page admin.", cat: "funny" },
+            { text: "Never have I ever had a crush on a Wikipedia editor.", cat: "funny" }
+        ];
+
+        const container = document.getElementById('questions-container');
+        questions.forEach((q, i) => {
+            const html = `
+                <div class="question-card">
+                    <span class="category-tag ${q.cat}">${q.cat.toUpperCase()}</span>
+                    <div class="question-text"><span class="question-number">${i+1}</span>${q.text}</div>
+                </div>
+            `;
+            container.insertAdjacentHTML('beforeend', html);
+        });
+    </script>
+</body>
+</html>
